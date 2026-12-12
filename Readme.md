@@ -1,4 +1,4 @@
-# CineSense — Movie Review Sentiment Dashboard 
+# CineSense — Movie Review Sentiment Dashboard  
 
 A Streamlit and scikit-learn sentiment analysis application for movie reviews, featuring live single-review scoring with word-level explainability, batch CSV analysis, vocabulary exploration, and session history tracking.
 
