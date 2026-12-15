@@ -2,7 +2,7 @@
 
 A Streamlit and scikit-learn sentiment analysis application for movie reviews, featuring live single-review scoring with word-level explainability, batch CSV analysis, vocabulary exploration, and session history tracking.
 
-## Features
+## Features 
 
 - **Live Review Analyzer**
   - Five preset sample reviews (`Strong Positive`, `Strong Negative`, `Heartwarming Case`, `Negation Case`, `Mixed Review`) or custom text input.
